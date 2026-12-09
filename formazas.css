@@ -1,0 +1,8 @@
+body{
+    color: rgb(109, 209, 109);
+    background-color: green;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 3px solid rgb(112, 235, 42);
+    border-radius: 5px;
+    text-align: center;
+}
